@@ -1,0 +1,14 @@
+<svg width="160" height="30" viewBox="0 0 160 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mercedes-Benz star emblem -->
+  <circle cx="15" cy="15" r="14" stroke="#999" stroke-width="1.2" fill="white"/>
+  <circle cx="15" cy="15" r="12.5" stroke="#bbb" stroke-width="0.6" fill="white"/>
+  <!-- Three-pointed star -->
+  <polygon points="15,1.5 17.6,12.2 28,14 17.6,17.8 15,28.5 12.4,17.8 2,14 12.4,12.2" fill="#222" opacity="0"/>
+  <!-- Star arms -->
+  <path d="M15 2.5 L15 15" stroke="#222" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M15 15 L25.5 21.5" stroke="#222" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M15 15 L4.5 21.5" stroke="#222" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="15" cy="15" r="2.2" fill="#222"/>
+  <!-- Mercedes-Benz text -->
+  <text x="35" y="20" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="currentColor" letter-spacing="1">Mercedes-Benz</text>
+</svg>
